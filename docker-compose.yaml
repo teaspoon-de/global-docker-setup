@@ -26,6 +26,7 @@ services:
     restart: always
     environment:
       NGINX_PROXY_CONTAINER: nginx-proxy
+      DEFAULT_KEY_SIZE: "ec-384"
     volumes:
       - /etc/nginx/certs:/etc/nginx/certs:rw
       - /usr/share/nginx/html:/usr/share/nginx/html:rw
